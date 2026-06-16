@@ -1,0 +1,64 @@
+body{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: hsl(0, 0%, 95%);
+}
+.stopwatch{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  border: 5px solid;
+  border-radius: 50px;
+  background-color: white;
+  padding: 30px;
+}
+.display{
+  font-size: 5rem;
+  font-family: monospace;
+  font-weight: bold;
+  color: hsl(0, 0%, 30%);
+  text-shadow: 2px 2px 2px hsl(0, 0%, 0%, 0.75);
+  margin-bottom: 25px;
+}
+.controls button{
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.5s ease;
+}
+.start-button{
+  font-size: 1.5rem;
+  background-color: hsl(120, 68%, 60%);
+  color: white;
+  border: none;
+  border-radius: 30px;
+  margin: 5px;
+  padding: 15px;
+}
+.start-button:hover{
+  background-color: hsl(120, 68%, 50%);
+}
+.stop-button{
+  font-size: 1.5rem;
+  background-color: hsl(0, 68%, 60%);
+  color: white;
+  border: none;
+  border-radius: 30px;
+  margin: 5px;
+  padding: 15px;
+}
+.stop-button:hover{
+  background-color: hsl(0, 68%, 40%);
+}
+.reset-button{
+  font-size: 1.5rem;
+  background-color: hsl(205, 68%, 60%);
+  color: white;
+  border: none;
+  border-radius: 30px;
+  margin: 5px;
+  padding: 15px;
+}
+.reset-button:hover{
+  background-color: hsl(205, 68%, 40%);
+}
